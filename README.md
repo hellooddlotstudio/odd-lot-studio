@@ -1,12 +1,13 @@
 # Odd Lot Studio: product source
 
-Version 1.0 · 2026-11-27
+Version 1.1 · 2026-11-27
 
 Source and build scripts for the six Odd Lot Studio experiments. Scheduled Claude runs download oddlot-source.zip from this repo, work on a copy, and upload a new zip when they change something.
 
 | Folder | What |
 |---|---|
-| cryptobook | KDP puzzle book: build.py (interior), cover.py, proverbs.txt |
+| cryptobook | KDP book 1, Large Print Cryptograms: build.py, cover.py, proverbs.txt |
+| wsbook | KDP book 2, Large Print Word Search Vol. 1: build.py, cover.py, themes.py |
 | pod | Redbubble designs: make_designs.py, svg, png, redbubble-listings.csv |
 | site-src, listinglimits-site | Counter tool site (Cloudflare Pages project listinglimits) |
 | puzzle-api, api-pages | Puzzle API source and the bundled _worker.js (Pages project oddlot-puzzle-api) |
